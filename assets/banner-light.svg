@@ -1,50 +1,80 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 184" width="900" height="184" role="img" aria-label="Hernux — @iHernux">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 220" width="900" height="220" role="img" aria-label="Hernux — @iHernux">
   <defs>
+    <clipPath id="banner-clip-light">
+      <rect x="1" y="1" width="898" height="218" rx="13.5"/>
+    </clipPath>
     <linearGradient id="bg-light" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0%" stop-color="#ffffff"/>
-      <stop offset="100%" stop-color="#f6f8fa"/>
+      <stop offset="65%" stop-color="#f8fafc"/>
+      <stop offset="100%" stop-color="#f3f4fa"/>
+    </linearGradient>
+    <radialGradient id="glow-violet-light" cx="0.82" cy="0.28" r="0.45">
+      <stop offset="0%" stop-color="#7c3aed" stop-opacity="0.09"/>
+      <stop offset="100%" stop-color="#7c3aed" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glow-cyan-light" cx="0.62" cy="0.88" r="0.42">
+      <stop offset="0%" stop-color="#0284c7" stop-opacity="0.07"/>
+      <stop offset="100%" stop-color="#0284c7" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="monogram-light" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#7c3aed" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#0284c7" stop-opacity="0.10"/>
     </linearGradient>
     <pattern id="dots-light" width="24" height="24" patternUnits="userSpaceOnUse">
       <circle cx="2" cy="2" r="1" fill="#6e7781" opacity="0.16"/>
     </pattern>
     <linearGradient id="fade-left-light" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.92"/>
-      <stop offset="48%" stop-color="#fcfdfe" stop-opacity="0.65"/>
-      <stop offset="100%" stop-color="#f6f8fa" stop-opacity="0.05"/>
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.88"/>
+      <stop offset="55%" stop-color="#f8fafc" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#f3f4fa" stop-opacity="0"/>
     </linearGradient>
   </defs>
 
-  <rect x="0.5" y="0.5" width="899" height="183" rx="12" fill="url(#bg-light)" stroke="#d0d7de" stroke-width="1"/>
-  <rect x="1" y="1" width="898" height="182" rx="11.5" fill="url(#dots-light)"/>
-  <rect x="1" y="1" width="898" height="182" rx="11.5" fill="url(#fade-left-light)"/>
+  <rect x="0.5" y="0.5" width="899" height="219" rx="14" fill="url(#bg-light)" stroke="#d0d7de" stroke-width="1"/>
+  <g clip-path="url(#banner-clip-light)">
+    <rect x="1" y="1" width="898" height="218" fill="url(#dots-light)"/>
+    <rect x="1" y="1" width="898" height="218" fill="url(#fade-left-light)"/>
+    <rect x="1" y="1" width="898" height="218" fill="url(#glow-violet-light)"/>
+    <rect x="1" y="1" width="898" height="218" fill="url(#glow-cyan-light)"/>
+  </g>
 
   <!-- Monogram -->
-  <rect x="40" y="38" width="38" height="38" rx="9" fill="#0969da" fill-opacity="0.08" stroke="#0969da" stroke-opacity="0.32" stroke-width="1"/>
-  <path d="M50 47h4.5v8h9v-8H68v20h-4.5v-8h-9v8H50Z" fill="#0969da"/>
+  <rect x="36" y="34" width="44" height="44" rx="11" fill="url(#monogram-light)" stroke="#6d28d9" stroke-opacity="0.30" stroke-width="1"/>
+  <path d="M48 45h5.5v9h9v-9H68v22h-5.5v-8.5h-9V67H48Z" fill="#1f2328"/>
 
   <!-- Identity -->
-  <text x="92" y="66" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Liberation Sans', 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="28" font-weight="700" letter-spacing="-0.4" fill="#1f2328">Hernux</text>
-  <text x="218" y="64" font-family="ui-monospace, SFMono-Regular, 'Liberation Mono', 'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="14" font-weight="500" fill="#6e7781">@iHernux</text>
+  <text x="94" y="66" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Liberation Sans', 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="32" font-weight="700" letter-spacing="-0.5" fill="#1f2328">Hernux</text>
+  <rect x="234" y="43" width="88" height="26" rx="13" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
+  <text x="278" y="60" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'Liberation Mono', 'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="12.5" font-weight="500" fill="#6d28d9">@iHernux</text>
 
-  <!-- Subtitle & domains -->
-  <text x="40" y="114" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Liberation Sans', 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="14.5" font-weight="400" fill="#59636e">Building web apps, Android tools, and self-contained utilities.</text>
-  <text x="40" y="148" font-family="ui-monospace, SFMono-Regular, 'Liberation Mono', 'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="11.5" font-weight="500" letter-spacing="1.2" fill="#6e7781">WEB  ·  ANDROID  ·  EDGE  ·  OFFLINE TOOLS</text>
+  <!-- Subtitle -->
+  <text x="36" y="109" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Liberation Sans', 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="15" font-weight="400" fill="#59636e">Shipping web apps, Android software, and offline-first tools.</text>
 
-  <!-- Right architectural summary card -->
-  <rect x="604" y="30" width="256" height="124" rx="9" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
+  <!-- Live endpoint pills -->
+  <rect x="36" y="148" width="156" height="28" rx="14" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
+  <circle cx="51" cy="162" r="3.5" fill="#1a7f37"/>
+  <text x="62" y="166" font-family="ui-monospace, SFMono-Regular, 'Liberation Mono', 'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="11.5" font-weight="500" fill="#1f2328">ddnet-archive.xyz</text>
 
-  <text x="622" y="56" font-family="ui-monospace, SFMono-Regular, 'Liberation Mono', 'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="11" font-weight="500" letter-spacing="0.6" fill="#6e7781">FOCUS</text>
-  <text x="842" y="56" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'Liberation Mono', 'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="11.5" font-weight="500" fill="#1f2328">Web &amp; Tools</text>
-  <line x1="622" y1="68" x2="842" y2="68" stroke="#d0d7de" stroke-opacity="0.7" stroke-width="1"/>
+  <rect x="200" y="148" width="122" height="28" rx="14" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
+  <circle cx="215" cy="162" r="3.5" fill="#0d9488"/>
+  <text x="226" y="166" font-family="ui-monospace, SFMono-Regular, 'Liberation Mono', 'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="11.5" font-weight="500" fill="#1f2328">fazly.com.tr</text>
 
-  <text x="622" y="83" font-family="ui-monospace, SFMono-Regular, 'Liberation Mono', 'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="11" font-weight="500" letter-spacing="0.6" fill="#6e7781">STACK</text>
-  <text x="842" y="83" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'Liberation Mono', 'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="11.5" font-weight="500" fill="#1f2328">TS · Kotlin · SQL</text>
-  <line x1="622" y1="95" x2="842" y2="95" stroke="#d0d7de" stroke-opacity="0.7" stroke-width="1"/>
+  <rect x="330" y="148" width="136" height="28" rx="14" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
+  <circle cx="345" cy="162" r="3.5" fill="#d97706"/>
+  <text x="356" y="166" font-family="ui-monospace, SFMono-Regular, 'Liberation Mono', 'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="11.5" font-weight="500" fill="#1f2328">hytalecave.com</text>
 
-  <text x="622" y="110" font-family="ui-monospace, SFMono-Regular, 'Liberation Mono', 'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="11" font-weight="500" letter-spacing="0.6" fill="#6e7781">INFRA</text>
-  <text x="842" y="110" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'Liberation Mono', 'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="11.5" font-weight="500" fill="#1f2328">Cloudflare · Supabase</text>
-  <line x1="622" y1="122" x2="842" y2="122" stroke="#d0d7de" stroke-opacity="0.7" stroke-width="1"/>
+  <!-- Right mini code card -->
+  <rect x="528" y="24" width="336" height="172" rx="10" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
+  <circle cx="545" cy="38" r="3.2" fill="#afb8c1"/>
+  <circle cx="557" cy="38" r="3.2" fill="#afb8c1"/>
+  <circle cx="569" cy="38" r="3.2" fill="#afb8c1"/>
+  <text x="848" y="42" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'Liberation Mono', 'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="11" fill="#6e7781">profile.ts</text>
+  <line x1="529" y1="51" x2="863" y2="51" stroke="#d8dee4" stroke-width="1"/>
 
-  <text x="622" y="137" font-family="ui-monospace, SFMono-Regular, 'Liberation Mono', 'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="11" font-weight="500" letter-spacing="0.6" fill="#6e7781">REPOS</text>
-  <text x="842" y="137" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'Liberation Mono', 'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="11.5" font-weight="500" fill="#59636e">Most builds private</text>
+  <text x="544" y="73" font-family="ui-monospace, SFMono-Regular, 'Liberation Mono', 'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="11" fill="#1f2328"><tspan fill="#cf222e">const</tspan> <tspan fill="#0550ae">builds</tspan> <tspan fill="#59636e">= {</tspan></text>
+  <text x="544" y="93" font-family="ui-monospace, SFMono-Regular, 'Liberation Mono', 'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="11" fill="#1f2328">  <tspan fill="#116329">web:</tspan>    <tspan fill="#59636e">[</tspan><tspan fill="#0a3069">"DDNet"</tspan><tspan fill="#59636e">,</tspan> <tspan fill="#0a3069">"Fazly"</tspan><tspan fill="#59636e">,</tspan> <tspan fill="#0a3069">"Hytale Cave"</tspan><tspan fill="#59636e">],</tspan></text>
+  <text x="544" y="113" font-family="ui-monospace, SFMono-Regular, 'Liberation Mono', 'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="11" fill="#1f2328">  <tspan fill="#116329">mobile:</tspan> <tspan fill="#59636e">[</tspan><tspan fill="#0a3069">"GlucoWise (Android)"</tspan><tspan fill="#59636e">],</tspan></text>
+  <text x="544" y="133" font-family="ui-monospace, SFMono-Regular, 'Liberation Mono', 'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="11" fill="#1f2328">  <tspan fill="#116329">tools:</tspan>  <tspan fill="#59636e">[</tspan><tspan fill="#0a3069">"LaserCraft OS"</tspan><tspan fill="#59636e">],</tspan></text>
+  <text x="544" y="153" font-family="ui-monospace, SFMono-Regular, 'Liberation Mono', 'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="11" fill="#1f2328">  <tspan fill="#116329">repos:</tspan>  <tspan fill="#8250df">"mostly private"</tspan></text>
+  <text x="544" y="173" font-family="ui-monospace, SFMono-Regular, 'Liberation Mono', 'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="11" fill="#59636e">};</text>
 </svg>
