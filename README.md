@@ -9,35 +9,13 @@ Most of my active repositories are private. Below are the products currently liv
 ### Selected Work
 
 <p align="center">
-  <a href="https://ddnet-archive.xyz">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="./assets/card-ddnet-dark.png">
-      <source media="(prefers-color-scheme: light)" srcset="./assets/card-ddnet-light.png">
-      <img alt="DDNet Archive" src="./assets/card-ddnet-dark.png" width="430">
-    </picture>
-  </a>
+  <a href="https://ddnet-archive.xyz"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-ddnet-dark.png"><source media="(prefers-color-scheme: light)" srcset="./assets/card-ddnet-light.png"><img alt="DDNet Archive" src="./assets/card-ddnet-dark.png" width="412"></picture></a>
   &nbsp;
-  <a href="https://fazly.com.tr">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="./assets/card-fazly-dark.png">
-      <source media="(prefers-color-scheme: light)" srcset="./assets/card-fazly-light.png">
-      <img alt="Fazly" src="./assets/card-fazly-dark.png" width="430">
-    </picture>
-  </a>
-  <br>
-  <a href="https://hytalecave.com">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="./assets/card-hytale-dark.png">
-      <source media="(prefers-color-scheme: light)" srcset="./assets/card-hytale-light.png">
-      <img alt="Hytale Cave" src="./assets/card-hytale-dark.png" width="430">
-    </picture>
-  </a>
+  <a href="https://fazly.com.tr"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-fazly-dark.png"><source media="(prefers-color-scheme: light)" srcset="./assets/card-fazly-light.png"><img alt="Fazly" src="./assets/card-fazly-dark.png" width="412"></picture></a>
+  <br><br>
+  <a href="https://hytalecave.com"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-hytale-dark.png"><source media="(prefers-color-scheme: light)" srcset="./assets/card-hytale-light.png"><img alt="Hytale Cave" src="./assets/card-hytale-dark.png" width="412"></picture></a>
   &nbsp;
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/card-lasercraft-dark.png">
-    <source media="(prefers-color-scheme: light)" srcset="./assets/card-lasercraft-light.png">
-    <img alt="LaserCraft OS" src="./assets/card-lasercraft-dark.png" width="430">
-  </picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-lasercraft-dark.png"><source media="(prefers-color-scheme: light)" srcset="./assets/card-lasercraft-light.png"><img alt="LaserCraft OS" src="./assets/card-lasercraft-dark.png" width="412"></picture>
 </p>
 
 <p align="center">
