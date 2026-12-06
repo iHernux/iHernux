@@ -35,6 +35,10 @@ Most of my active repositories are private. Below are the products currently liv
   <img alt="GlucoWise Android Architecture" src="./assets/card-glucowise-dark.svg" width="100%">
 </picture>
 
+<br><br>
+
+<a href="https://github.com/iHernux/GlassWidgets"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-glasswidgets-dark.png"><source media="(prefers-color-scheme: light)" srcset="./assets/card-glasswidgets-light.png"><img alt="GlassWidgets Frosted Android Widget Suite" src="./assets/card-glasswidgets-dark.png" width="100%"></picture></a>
+
 ### Stack
 
 <picture>
