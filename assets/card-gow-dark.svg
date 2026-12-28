@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 208" width="900" height="208" role="img" aria-label="God of War (2005) PS2 Turkish localization and MIPS engine card">
+  <defs>
+    <linearGradient id="gow-bg-dark" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#140f11"/>
+      <stop offset="100%" stop-color="#1c1214"/>
+    </linearGradient>
+    <style>
+      .flow-arrow { animation: gow-flow 3.6s ease-in-out infinite; }
+      .flow-a2 { animation-delay: 0.55s; }
+      .flow-a3 { animation-delay: 1.1s; }
+      .live-ring { animation: gow-pulse 3.2s ease-out infinite; transform-box: fill-box; transform-origin: center; }
+      @keyframes gow-flow {
+        0%, 100% { opacity: 0.42; }
+        50% { opacity: 1; }
+      }
+      @keyframes gow-pulse {
+        0% { transform: scale(1); opacity: 0.7; }
+        70%, 100% { transform: scale(2.4); opacity: 0; }
+      }
+      @media (prefers-reduced-motion: reduce) {
+        .flow-arrow, .live-ring { animation: none; opacity: 1; }
+        .live-ring { opacity: 0; }
+      }
+    </style>
+  </defs>
+
+  <rect x="0.5" y="0.5" width="899" height="207" rx="14" fill="url(#gow-bg-dark)" stroke="#3a282c" stroke-width="1"/>
+
+  <!-- Emblem (Omega) + Title -->
+  <rect x="28" y="22" width="32" height="32" rx="9" fill="#331519" stroke="#ef4444" stroke-opacity="0.45" stroke-width="1"/>
+  <path d="M37.5 45.2H41.5L41.5 42.9A6.4 6.4 0 1 1 46.5 42.9L46.5 45.2H50.5" fill="none" stroke="#f87171" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="72" y="45" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Liberation Sans', 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="20" font-weight="700" letter-spacing="-0.3" fill="#f3f5f7">God of War (2005) · PS2 TR</text>
+
+  <!-- Right status pills -->
+  <rect x="426" y="25" width="148" height="24" rx="12" fill="#171b20" stroke="#29303a" stroke-width="1"/>
+  <text x="500" y="41" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'Liberation Mono', 'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="11" font-weight="500" fill="#f87171">PS2 · Python · MIPS</text>
+
+  <rect x="582" y="25" width="120" height="24" rx="12" fill="#171b20" stroke="#29303a" stroke-width="1"/>
+  <circle class="live-ring" cx="596" cy="37" r="3.4" fill="#3fb950"/>
+  <circle cx="596" cy="37" r="3.2" fill="#3fb950"/>
+  <text x="606" y="41" font-family="ui-monospace, SFMono-Regular, 'Liberation Mono', 'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="11" font-weight="500" fill="#adb6c2">Public · v1.0</text>
+
+  <rect x="710" y="25" width="162" height="24" rx="12" fill="#331519" fill-opacity="0.72" stroke="#ef4444" stroke-opacity="0.40" stroke-width="1"/>
+  <text x="791" y="41" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'Liberation Mono', 'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="11" font-weight="500" fill="#fca5a5">SCUS-97399 · .pnach</text>
+
+  <!-- Subtitle -->
+  <text x="28" y="77" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Liberation Sans', 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="400" fill="#adb6c2">Dual-layer DVD-9 localization toolkit, lossless-PCM cutscene remuxer, and MIPS R5900 runtime subtitle engine.</text>
+
+  <!-- 4-node horizontal architecture pipeline -->
+  <rect x="28" y="98" width="187" height="62" rx="10" fill="#171b20" stroke="#29303a" stroke-width="1"/>
+  <text x="44" y="123" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Liberation Sans', 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#f3f5f7">ISO / WAD / FLP</text>
+  <text x="44" y="144" font-family="ui-monospace, SFMono-Regular, 'Liberation Mono', 'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="11" fill="#8b949e">DVD-9 · Win-1254 Font</text>
+
+  <path class="flow-arrow" d="M222 129h16m-4-4l4 4-4 4" fill="none" stroke="#ef4444" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <rect x="247" y="98" width="187" height="62" rx="10" fill="#171b20" stroke="#29303a" stroke-width="1"/>
+  <text x="263" y="123" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Liberation Sans', 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#f3f5f7">PSS Remuxer</text>
+  <text x="263" y="144" font-family="ui-monospace, SFMono-Regular, 'Liberation Mono', 'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="11" fill="#8b949e">37 Cutscenes · Raw PCM</text>
+
+  <path class="flow-arrow flow-a2" d="M441 129h16m-4-4l4 4-4 4" fill="none" stroke="#ef4444" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <rect x="466" y="98" width="187" height="62" rx="10" fill="#331519" fill-opacity="0.65" stroke="#ef4444" stroke-opacity="0.48" stroke-width="1"/>
+  <text x="482" y="123" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Liberation Sans', 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#fca5a5">MIPS R5900 Hooks</text>
+  <text x="482" y="144" font-family="ui-monospace, SFMono-Regular, 'Liberation Mono', 'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="11" fill="#f87171">61 Voices · 16:9 .PSS</text>
+
+  <path class="flow-arrow flow-a3" d="M660 129h16m-4-4l4 4-4 4" fill="none" stroke="#ef4444" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <rect x="685" y="98" width="187" height="62" rx="10" fill="#171b20" stroke="#29303a" stroke-width="1"/>
+  <text x="701" y="123" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Liberation Sans', 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#f3f5f7">MipsTestVM</text>
+  <text x="701" y="144" font-family="ui-monospace, SFMono-Regular, 'Liberation Mono', 'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="11" fill="#8b949e">25 Unit Tests · SHA-256</text>
+
+  <!-- Footer line -->
+  <text x="28" y="185" font-family="ui-monospace, SFMono-Regular, 'Liberation Mono', 'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="11.5" fill="#7d8794">2,067 strings + 283 HUD/Menu labels  ·  6 Save State/spam guards  ·  PCSX2 / ARMSX2 / NetherSX2</text>
+</svg>

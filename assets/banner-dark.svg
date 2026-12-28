@@ -9,11 +9,11 @@
       <stop offset="100%" stop-color="#141824"/>
     </linearGradient>
     <radialGradient id="glow-violet-dark" cx="0.82" cy="0.28" r="0.45">
-      <stop offset="0%" stop-color="#8b5cf6" stop-opacity="0.16"/>
+      <stop offset="0%" stop-color="#8b5cf6" stop-opacity="0.18"/>
       <stop offset="100%" stop-color="#8b5cf6" stop-opacity="0"/>
     </radialGradient>
     <radialGradient id="glow-cyan-dark" cx="0.62" cy="0.88" r="0.42">
-      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.11"/>
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.12"/>
       <stop offset="100%" stop-color="#38bdf8" stop-opacity="0"/>
     </radialGradient>
     <linearGradient id="monogram-dark" x1="0" y1="0" x2="1" y2="1">
@@ -28,14 +28,39 @@
       <stop offset="55%" stop-color="#10151e" stop-opacity="0.35"/>
       <stop offset="100%" stop-color="#141824" stop-opacity="0"/>
     </linearGradient>
+    <style>
+      .glow-breathe { animation: breathe 9s ease-in-out infinite; }
+      .glow-b2 { animation-delay: -4.5s; }
+      .pulse-ring { animation: pulse 3.4s ease-out infinite; transform-box: fill-box; transform-origin: center; }
+      .pulse-d2 { animation-delay: 1.1s; }
+      .pulse-d3 { animation-delay: 2.2s; }
+      .cursor { animation: blink 1.1s steps(1, end) infinite; }
+      @keyframes breathe {
+        0%, 100% { opacity: 0.72; }
+        50% { opacity: 1; }
+      }
+      @keyframes pulse {
+        0% { transform: scale(1); opacity: 0.7; }
+        70%, 100% { transform: scale(2.5); opacity: 0; }
+      }
+      @keyframes blink {
+        0%, 49% { opacity: 0.9; }
+        50%, 100% { opacity: 0; }
+      }
+      @media (prefers-reduced-motion: reduce) {
+        .glow-breathe, .pulse-ring, .cursor { animation: none; }
+        .pulse-ring { opacity: 0; }
+        .cursor { opacity: 0.85; }
+      }
+    </style>
   </defs>
 
   <rect x="0.5" y="0.5" width="899" height="219" rx="14" fill="url(#bg-dark)" stroke="#30363d" stroke-width="1"/>
   <g clip-path="url(#banner-clip-dark)">
     <rect x="1" y="1" width="898" height="218" fill="url(#dots-dark)"/>
     <rect x="1" y="1" width="898" height="218" fill="url(#fade-left-dark)"/>
-    <rect x="1" y="1" width="898" height="218" fill="url(#glow-violet-dark)"/>
-    <rect x="1" y="1" width="898" height="218" fill="url(#glow-cyan-dark)"/>
+    <rect class="glow-breathe" x="1" y="1" width="898" height="218" fill="url(#glow-violet-dark)"/>
+    <rect class="glow-breathe glow-b2" x="1" y="1" width="898" height="218" fill="url(#glow-cyan-dark)"/>
   </g>
 
   <!-- Monogram -->
@@ -48,18 +73,21 @@
   <text x="278" y="60" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'Liberation Mono', 'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="12.5" font-weight="500" fill="#a78bfa">@iHernux</text>
 
   <!-- Subtitle -->
-  <text x="36" y="109" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Liberation Sans', 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="15" font-weight="400" fill="#9198a1">Shipping web apps, Android software, and offline-first tools.</text>
+  <text x="36" y="109" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Liberation Sans', 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="14.5" font-weight="400" fill="#9198a1">Shipping web apps, Android software, and reverse-engineered tools.</text>
 
   <!-- Live endpoint pills -->
   <rect x="36" y="148" width="156" height="28" rx="14" fill="#161b22" stroke="#30363d" stroke-width="1"/>
+  <circle class="pulse-ring" cx="51" cy="162" r="3.6" fill="#3fb950"/>
   <circle cx="51" cy="162" r="3.5" fill="#3fb950"/>
   <text x="62" y="166" font-family="ui-monospace, SFMono-Regular, 'Liberation Mono', 'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="11.5" font-weight="500" fill="#c9d1d9">ddnet-archive.xyz</text>
 
   <rect x="200" y="148" width="122" height="28" rx="14" fill="#161b22" stroke="#30363d" stroke-width="1"/>
+  <circle class="pulse-ring pulse-d2" cx="215" cy="162" r="3.6" fill="#2dd4bf"/>
   <circle cx="215" cy="162" r="3.5" fill="#2dd4bf"/>
   <text x="226" y="166" font-family="ui-monospace, SFMono-Regular, 'Liberation Mono', 'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="11.5" font-weight="500" fill="#c9d1d9">fazly.com.tr</text>
 
   <rect x="330" y="148" width="136" height="28" rx="14" fill="#161b22" stroke="#30363d" stroke-width="1"/>
+  <circle class="pulse-ring pulse-d3" cx="345" cy="162" r="3.6" fill="#f59e0b"/>
   <circle cx="345" cy="162" r="3.5" fill="#f59e0b"/>
   <text x="356" y="166" font-family="ui-monospace, SFMono-Regular, 'Liberation Mono', 'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="11.5" font-weight="500" fill="#c9d1d9">hytalecave.com</text>
 
@@ -73,8 +101,9 @@
 
   <text x="544" y="73" font-family="ui-monospace, SFMono-Regular, 'Liberation Mono', 'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="11" fill="#c9d1d9"><tspan fill="#ff7b72">const</tspan> <tspan fill="#79c0ff">builds</tspan> <tspan fill="#8b949e">= {</tspan></text>
   <text x="544" y="93" font-family="ui-monospace, SFMono-Regular, 'Liberation Mono', 'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="11" fill="#c9d1d9">  <tspan fill="#7ee787">web:</tspan>    <tspan fill="#8b949e">[</tspan><tspan fill="#a5d6ff">"DDNet"</tspan><tspan fill="#8b949e">,</tspan> <tspan fill="#a5d6ff">"Fazly"</tspan><tspan fill="#8b949e">,</tspan> <tspan fill="#a5d6ff">"Hytale Cave"</tspan><tspan fill="#8b949e">],</tspan></text>
-  <text x="544" y="113" font-family="ui-monospace, SFMono-Regular, 'Liberation Mono', 'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="11" fill="#c9d1d9">  <tspan fill="#7ee787">mobile:</tspan> <tspan fill="#8b949e">[</tspan><tspan fill="#a5d6ff">"GlucoWise (Android)"</tspan><tspan fill="#8b949e">],</tspan></text>
-  <text x="544" y="133" font-family="ui-monospace, SFMono-Regular, 'Liberation Mono', 'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="11" fill="#c9d1d9">  <tspan fill="#7ee787">tools:</tspan>  <tspan fill="#8b949e">[</tspan><tspan fill="#a5d6ff">"LaserCraft OS"</tspan><tspan fill="#8b949e">],</tspan></text>
+  <text x="544" y="113" font-family="ui-monospace, SFMono-Regular, 'Liberation Mono', 'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="11" fill="#c9d1d9">  <tspan fill="#7ee787">mobile:</tspan> <tspan fill="#8b949e">[</tspan><tspan fill="#a5d6ff">"GlucoWise"</tspan><tspan fill="#8b949e">,</tspan> <tspan fill="#a5d6ff">"GlassWidgets"</tspan><tspan fill="#8b949e">],</tspan></text>
+  <text x="544" y="133" font-family="ui-monospace, SFMono-Regular, 'Liberation Mono', 'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="11" fill="#c9d1d9">  <tspan fill="#7ee787">tools:</tspan>  <tspan fill="#8b949e">[</tspan><tspan fill="#a5d6ff">"LaserCraft OS"</tspan><tspan fill="#8b949e">,</tspan> <tspan fill="#a5d6ff">"GoW PS2 TR"</tspan><tspan fill="#8b949e">],</tspan></text>
   <text x="544" y="153" font-family="ui-monospace, SFMono-Regular, 'Liberation Mono', 'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="11" fill="#c9d1d9">  <tspan fill="#7ee787">repos:</tspan>  <tspan fill="#d2a8ff">"mostly private"</tspan></text>
   <text x="544" y="173" font-family="ui-monospace, SFMono-Regular, 'Liberation Mono', 'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="11" fill="#8b949e">};</text>
+  <rect class="cursor" x="560" y="162" width="6.5" height="13" rx="1.2" fill="#a78bfa"/>
 </svg>
