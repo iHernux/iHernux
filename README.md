@@ -31,6 +31,8 @@ Most of my active repositories are private. Below are the products currently liv
   &nbsp;·&nbsp;
   <a href="https://github.com/iHernux/GlassWidgets">GlassWidgets</a>
   &nbsp;·&nbsp;
+  <a href="https://github.com/iHernux/A55Opti">A55Opti</a>
+  &nbsp;·&nbsp;
   <a href="https://github.com/iHernux/god-of-war-1-ps2-turkce-yama">god-of-war-1-ps2-turkce-yama</a>
 </p>
 
@@ -45,6 +47,10 @@ Most of my active repositories are private. Below are the products currently liv
 <br><br>
 
 <a href="https://github.com/iHernux/GlassWidgets"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-glasswidgets-dark.png"><source media="(prefers-color-scheme: light)" srcset="./assets/card-glasswidgets-light.png"><img alt="GlassWidgets Frosted Android Widget Suite" src="./assets/card-glasswidgets-dark.png" width="100%"></picture></a>
+
+<br><br>
+
+<a href="https://github.com/iHernux/A55Opti"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-a55opti-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/card-a55opti-light.svg"><img alt="A55Opti Selective Android ART Optimizer" src="./assets/card-a55opti-dark.svg" width="100%"></picture></a>
 
 ### Systems & Reverse Engineering
 
